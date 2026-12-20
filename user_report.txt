@@ -1,0 +1,49 @@
+==============================================================
+   PERSONAL SECURITY RISK ASSESSMENT REPORT
+==============================================================
+Security Risk Score : 60.0 / 100
+Risk Level          : Medium
+
+Result for each area (higher percentage = riskier habits):
+  Device Security               0%                      
+  Software Security            33%  #######             
+  Authentication Security     100%  ####################  <-- WEAK
+  Network Security             67%  #############         <-- WEAK
+  Phishing Awareness           58%  ############          <-- WEAK
+  Data Protection              78%  ################      <-- WEAK
+  Safe Browsing Behavior       67%  #############         <-- WEAK
+
+Weak areas (most important first):
+
+1. Authentication Security
+   Related threat : Account takeover
+   CIA affected   : Confidentiality
+   Control        : Two-factor authentication
+   Recommendation : Turn on two-factor authentication for email, banking and social media accounts.
+
+2. Phishing Awareness
+   Related threat : Phishing and social engineering
+   CIA affected   : Confidentiality
+   Control        : Verify the sender and the link before acting
+   Recommendation : Never share OTPs, ignore unknown links and verify messages through official channels.
+
+3. Data Protection
+   Related threat : Data leakage through excessive app permissions
+   CIA affected   : Confidentiality
+   Control        : Review and limit app permissions
+   Recommendation : Check app permissions and deny any that the app does not need.
+
+4. Network Security
+   Related threat : Eavesdropping and rogue Wi-Fi networks
+   CIA affected   : Confidentiality, Integrity
+   Control        : Avoid untrusted networks for sensitive tasks
+   Recommendation : Avoid banking or logging in to important accounts on public Wi-Fi.
+
+5. Safe Browsing Behavior
+   Related threat : Malicious websites and fake virus pop-ups
+   CIA affected   : Integrity
+   Control        : Check website addresses and avoid unknown downloads
+   Recommendation : Check the website address before entering a password and close virus pop-ups.
+
+--------------------------------------------------------------
+Note: this is an awareness tool, not a professional security audit.
